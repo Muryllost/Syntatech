@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140">
+  <rect width="140" height="140" rx="34" fill="#131a2e"/>
+  <path d="M25 118 C50 85 65 60 90 45" fill="none" stroke="#0f9750" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+  <path d="M30 110 C50 70 70 50 110 30" fill="none" stroke="#0f9750" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="115" cy="26" r="9" fill="#0f9750"/>
+  <text x="164" y="80" font-size="46" font-weight="700" fill="#131a2e" font-family="'Plus Jakarta Sans', Inter, sans-serif">Syntatech</text>
+</svg>
